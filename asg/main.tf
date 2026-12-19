@@ -30,3 +30,9 @@ module "security_group" {
     Environment = "dev"
   }
 }
+  tags = {
+    Terraform   = "true"
+    Environment = "dev"
+    ManagedBy   = "DevOps"
+    TriggeredBy = "chain"
+} 
