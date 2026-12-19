@@ -17,5 +17,5 @@ module "vpc" {
     Environment = "dev"
     ManagedBy   = "DevOps"
     TriggeredBy = "chain"
-} 
   }
+}
